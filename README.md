@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hey there, I'm Adam-Austin38
 
-<!--
-**Adam-Austin38/Adam-Austin38** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Site reliability engineer · R
 
-Here are some ideas to get you started:
+I'm a site reliability engineer. Code is poetry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+
+- Haskell
+- Lua
+- Java & Kotlin
+- Python & Flask
+- Python, Go & Rust
+- OCaml
+- Elixir
+
+## Interests
+
+- self-hosting
+- type systems
+- clean code
+
+## Who am I
+
+- ⚡ Big on film photography
+- 📍 Based in Madrid
+- 🌱 Learning Danish and Mandarin
+- 🔭 Currently building a small CLI tool
+
+## Right now
+
+- 📚 Learning OCaml and Haskell
+- 🔨 Building a self-hosted dashboard
+
+## Beyond code
+
+- Enjoys self-hosting
+- Always up for a good book recommendation
+
+## Spoken languages
+
+- Lithuanian & Polish speaker
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
